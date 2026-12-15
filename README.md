@@ -42,6 +42,14 @@ An interactive beverage e-commerce platform featuring immersive animations, drin
 ## Connect With Me
 
 - **GitHub:** [@imKherson](https://github.com/imKherson)
-- **Email:** 
+- **Email:**
+
+- 
+## GitHub Stats
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=imKherson&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=imKherson&layout=compact&theme=tokyonight)
+
 
 
