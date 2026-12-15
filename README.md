@@ -7,7 +7,7 @@ I'm a Software Engineering student interested in building web applications and l
 
 I have experience developing academic and personal projects using frontend and backend technologies.
 
-##Tech Stack
+## Tech Stack
 
 **Frontend**
 - HTML, CSS, JavaScript
@@ -44,12 +44,6 @@ An interactive beverage e-commerce platform featuring immersive animations, drin
 - **GitHub:** [@imKherson](https://github.com/imKherson)
 - **Email:**
 
-- 
-## GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=imKherson&show_icons=true&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=imKherson&layout=compact&theme=tokyonight)
 
 
 
